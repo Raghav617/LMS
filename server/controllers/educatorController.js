@@ -18,8 +18,6 @@ export const updateRoleToEducator = async (req, res)=> {
     }
 }
 
-
-
 // Add new Course
 export const addCourse = async(req, res)=>{
     try {
